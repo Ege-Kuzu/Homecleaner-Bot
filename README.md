@@ -2,7 +2,7 @@
 
 Team Members:
 * Ege Kuzu - 220611021
-* Tuna Bahadır - [Öğrenci Nosu]
+* Tuna Bahadır - 220610018
 
 Project Description
 This project implements an sutonomous indoor cleaning robot simulation using ROS 2 Humble and Gazebo. The robot navigates a custom 2+1 apartment layout, generates a map using SLAM, and performs full coverage cleaning using a custom Waypoint-based planner.
