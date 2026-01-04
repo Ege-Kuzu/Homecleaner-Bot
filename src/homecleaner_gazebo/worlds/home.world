@@ -1,0 +1,71 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    <include><uri>model://sun</uri></include>
+    <include><uri>model://ground_plane</uri></include>
+
+    <model name="wall_north">
+      <pose>0 4 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>10 0.2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>10 0.2 2</size></box></geometry><material><script><name>Gazebo/White</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="wall_south">
+      <pose>0 -4 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>10 0.2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>10 0.2 2</size></box></geometry><material><script><name>Gazebo/White</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="wall_west">
+      <pose>-5 0 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 8.2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 8.2 2</size></box></geometry><material><script><name>Gazebo/White</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="wall_east">
+      <pose>5 0 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 8.2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 8.2 2</size></box></geometry><material><script><name>Gazebo/White</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="wall_mid_vertical_1">
+      <pose>0 3 1 0 0 0</pose> 
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 2 2</size></box></geometry><material><script><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+    </model>
+    
+    <model name="wall_mid_vertical_2">
+      <pose>0 -3 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 2 2</size></box></geometry><material><script><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+    </model>
+
+    <model name="wall_bedroom_split">
+      <pose>2.5 0 1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><box><size>5 0.2 2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>5 0.2 2</size></box></geometry><material><script><name>Gazebo/Grey</name></script></material></visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
